@@ -1,0 +1,18 @@
+so_kWh = float(input("Nhap so kWh : "))
+tien = 0
+
+if so_kWh > 200 :
+    so_kWh_can_tinh = so_kWh - 200
+    tien += so_kWh_can_tinh*3000
+    so_kWh-=so_kWh_can_tinh
+if 101 <= so_kWh <= 200 :
+    so_kWh_can_tinh = so_kWh-100
+    tien += so_kWh_can_tinh*2500
+    so_kWh-= so_kWh_can_tinh
+if 51 <= so_kWh <= 100:
+    so_kWh_can_tinh = so_kWh - 50
+    tien += so_kWh_can_tinh*2000
+    so_kWh -= so_kWh_can_tinh
+if so_kWh <=50 :
+    tien += so_kWh*1800
+print(f"Tien phai nop : {tien}")
